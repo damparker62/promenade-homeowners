@@ -1,0 +1,8 @@
+1. In WordPress go to Plugins > Add New Plugin > Upload Plugin.
+2. Upload Promenade-Homeowners-Milestone-1-v1.2.0.zip.
+3. Choose Replace current with uploaded when prompted.
+4. Activate Promenade Homeowners.
+5. Visit the website home page.
+6. Force-refresh Safari with Command + Shift + R if old styling remains.
+
+Do not activate two versions of the plugin at the same time.
